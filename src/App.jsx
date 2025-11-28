@@ -86,7 +86,7 @@ function App() {
       </div>
 
     {/* buttons */}
-    <div className="flex flex-col justify-evenly h-full gap-0">
+    <div className="flex flex-col justify-evenly h-full">
       <div className="flex justify-between h-full">
       <button onClick={() => dispatch({ type: actions.clear })} className="flex-2 hover:bg-blue-50 font-semibold">AC</button>
       <button onClick={() => dispatch({ type: actions.delete })} className="flex-1 text-red-700 font-semibold hover:bg-blue-50">DEL</button>
